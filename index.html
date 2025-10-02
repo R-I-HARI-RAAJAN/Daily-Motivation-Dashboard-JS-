@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Motivation Dashboard</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <div class="card" id="time-weather">
+            <div>
+                <div id="time-display">12:00 PM</div>
+                <div id="date-display">Thursday, October 2</div>
+            </div>
+            <div id="weather">
+                <div id="weather-icon">☀️</div>
+                <div id="weather-temp">25°C</div>
+                <div id="weather-desc">Sunny</div>
+            </div>
+        </div>
+
+        <div class="card" id="quote-of-the-day">
+            <p id="quote-text">"The best way to predict the future is to create it."</p>
+            <span id="quote-source">— Peter Drucker</span>
+        </div>
+
+        <div class="card" id="todo-list">
+            <h2>Today's Focus</h2>
+            <div id="tasks-container">
+                </div>
+            <form id="add-task-form">
+                <input type="text" id="new-task-input" placeholder="Add a new task...">
+                <button type="submit">Add</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
